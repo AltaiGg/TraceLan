@@ -1,0 +1,29 @@
+{
+  "entries": 54748,
+  "registries": {
+    "MA-L": {
+      "mirror": "https://raw.githubusercontent.com/jfisbein/ouidb-json/master/oui.txt.gz",
+      "upstream": "https://standards-oui.ieee.org/oui/oui.txt",
+      "download_date": "2026-12-11",
+      "compressed_sha256": "6ebe1c777122b0cf455e954210e8f9162fbf5541d08b1988b015b3a21f914399",
+      "entries": 40675,
+      "scope": "MA-L 24-bit; mirror, not independently compared with live IEEE"
+    },
+    "MA-M": {
+      "mirror": "https://github.com/runZeroInc/mac-tracker/blob/main/data/ieee/mam.csv",
+      "upstream": "https://standards-oui.ieee.org/oui28/mam.csv",
+      "download_date": "2026-12-13",
+      "source_blob_sha": "1d6563c35b8b5b334ebd849b20d49f9aee2d74e8",
+      "source_sha256": "d0991b6579a5a3886faab72c3b09a2121db38a8f88670b283803f7dade924f30",
+      "entries": 6729
+    },
+    "MA-S": {
+      "mirror": "https://github.com/runZeroInc/mac-tracker/blob/main/data/ieee/oui36.csv",
+      "upstream": "https://standards-oui.ieee.org/oui36/oui36.csv",
+      "download_date": "2026-12-13",
+      "source_blob_sha": "2be537522cb08940c2bfafc28a79389f04ce8eea",
+      "source_sha256": "13bafdd96b6ff3d7a47f6e206afc8299d2d685428585702a9f8b0eb4e49ac75b",
+      "entries": 7344
+    }
+  }
+}

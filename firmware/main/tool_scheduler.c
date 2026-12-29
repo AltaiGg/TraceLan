@@ -1,0 +1,22 @@
+#include "job_runner.h"
+#include "health_target.h"
+#include "mtu_tool.h"
+#include "trace_tool.h"
+#include "dhcp_probe.h"
+#include "lldp_listen.h"
+#include "tool_scheduler.h"
+#include "arp_scan.h"
+#include "port_scan.h"
+#include "ping_tool.h"
+#include "telnet.h"
+#include "ssh_terminal.h"
+#include "http_probe.h"
+#include "net_tools.h"
+#include "net_config.h"
+#include "snmp_client.h"
+#include "ssdp_scan.h"
+#include "mdns_scan.h"
+#include "batch_ping.h"
+bool tools_backend_busy(void){return health_target_running()||arp_scan_running()||port_scan_running()||ping_tool_running()||telnet_active()||ssh_terminal_active()||http_probe_running()||net_tools_running()||net_config_busy()||snmp_client_running()||ssdp_scan_running()||mdns_scan_running()||batch_ping_running()||lldp_listen_running()||dhcp_probe_running()||trace_tool_running()||mtu_tool_running();}
+
+bool tools_busy(void){return job_runner_reserved()||tools_backend_busy();}

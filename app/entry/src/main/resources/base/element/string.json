@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "网迹侦探网络检测工具"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "网迹侦探 TraceLan 局域网诊断工具"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "网迹侦探"
+    },
+    {
+      "name": "bluetooth_reason",
+      "value": "连接网迹探针，读取局域网状态并执行诊断"
+    }
+  ]
+}
