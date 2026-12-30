@@ -3962,7 +3962,7 @@ struct Index {
       const prefix = devices ? 'TraceLan-Devices-' : 'TraceLan-';
       const paths = await dialog.save({ newFileNames: [prefix + Date.now() + '.txt'], fileSuffixChoices: ['文本文件|.txt'] });
       if (!paths.length) { this.exportMessage = '已取消导出'; return; }
-      const file = fileIo.openSync(paths[0], fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.TRUNC);
+      const file: fileIo.File = await fileIo.open(paths[0], fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.TRUNC);
       openedFile = true;
       try {
         if (devices) {
@@ -3987,7 +3987,7 @@ struct Index {
           }
           await this.writeExport(file.fd, encoder.encodeInto(footer));
         }
-      } finally { fileIo.closeSync(file); }
+      } finally { await fileIo.close(file); }
       this.exportMessage = devices ? '已导出 ' + count + ' 条设备档案' : '报告已保存';
     } catch (err) {
       this.exportMessage = '导出未完成：' + String(err) +
